@@ -1,0 +1,69 @@
+﻿18 Digit Opportunity ID,Account ID,Parent Account ID,Created Date,Last Modified Date,Close Date,Type,Stage,Opportunity ARR,Billing State/Province,Install Subtype,Lead Source,Subscription Level Type,flag_closedwon_arr0,Stage_clean,flag_missing_Parent Account ID,flag_missing_Billing State/Province,flag_missing_Install Subtype,flag_missing_Lead Source,flag_missing_ARR,ARR_for_reporting
+006VK000002f4hdYAA,0016S00003TsdrL,001VK00000188HZ,2024-01-17,2024-01-30,2024-01-17,Existing Business,Closed Won,0.0,Washington,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+0066S000018Z0R9QAK,0016S00003VBFBZ,0016S00003OTMiO,2023-10-27,2024-04-19,2023-05-02,New Business,Closed Won,0.0,Washington,Single Unit,Unknown,Pro,1,Closed Won — No Revenue,0,0,0,1,0,0.0
+0066S00001AYMsAQAX,0016S00003XOy0c,0016S00003V8fc4,2023-10-13,2024-01-26,2023-10-01,New Business,Closed Won,0.0,California,N/A,Unknown,Pro,1,Closed Won — No Revenue,0,0,1,1,0,0.0
+006VK000004RyPBYA0,001VK000004jZUE,001VK0000035ZrV,2024-03-04,2024-05-01,2024-03-04,New Business,Closed Won,0.0,California,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000004ZCP1YAO,001VK000004uAon,001VK000001WIvh,2024-03-06,2024-05-03,2024-03-06,New Business,Closed Won,0.0,Unknown,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,1,0,0,0,0.0
+006VK000004ivtAYAQ,001VK0000058BQ5,0016S00003F4MlQ,2024-03-11,2024-03-29,2024-03-10,New Business,Closed Won,0.0,Illinois,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000004iwE6YAI,001VK0000058GEP,0016S00003F4MlQ,2024-03-11,2024-03-29,2024-03-10,New Business,Closed Won,0.0,Illinois,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000004izK2YAI,001VK000005863m,001VK000001WRz0,2024-03-11,2024-03-29,2024-03-10,New Business,Closed Won,0.0,Maryland,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000004j5sTYAQ,001VK0000058G4j,0016S00003F4MlQ,2024-03-11,2024-03-29,2024-03-10,New Business,Closed Won,0.0,Illinois,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK00000558eqYAA,001VK000005YeEg,001VK0000050bvx,2024-03-20,2024-05-03,2024-03-19,New Business,Closed Won,0.0,Oregon,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000055EdlYAE,001VK000005YZYM,001VK0000050bvx,2024-03-20,2024-05-03,2024-03-19,New Business,Closed Won,0.0,Oregon,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000005dXhDYAU,001VK000006FcW9,001VK000004ILA9,2024-04-04,2024-05-03,2024-04-03,New Business,Closed Won,0.0,Michigan,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000005dYTbYAM,001VK000006FWyd,001VK000004ILA9,2024-04-04,2024-05-03,2024-04-03,New Business,Closed Won,0.0,Michigan,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000005dZkcYAE,001VK000006FQ1y,0016S00002xL5df,2024-04-04,2024-05-03,2024-04-03,New Business,Closed Won,0.0,Michigan,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000005dadSYAQ,001VK000006Fd2P,001VK000004ILA9,2024-04-04,2024-05-03,2024-04-03,New Business,Closed Won,0.0,Michigan,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000005dfRpYAI,001VK000006FWLt,0016S00002xL5df,2024-04-04,2024-05-03,2024-04-03,New Business,Closed Won,0.0,Michigan,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000065hAYYAY,001VK000006k4GU,001VK000004Ewxu,2024-04-16,2024-06-03,2024-04-15,New Business,Closed Won,0.0,Unknown,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,1,0,0,0,0.0
+006VK0000065hQgYAI,001VK000006k46o,001VK000004Ewxu,2024-04-16,2024-06-03,2024-04-15,New Business,Closed Won,0.0,Unknown,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,1,0,0,0,0.0
+006VK000006utWFYAY,001VK000007m9Ht,0011W000024l3FN,2024-05-09,2024-05-21,2024-05-08,New Business,Closed Won,0.0,Vermont,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076kNWYAY,001VK0000081Ldj,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076nbXYAQ,001VK0000081k2b,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076nrfYAA,001VK0000081eYI,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076pa6YAA,001VK0000081SLq,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076qBEYAY,001VK0000081QtY,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076uOUYAY,001VK0000081ebX,001VK000001p0Gl,2024-05-15,2024-05-17,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076uRjYAI,001VK0000081aZX,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076wjeYAA,001VK0000081m61,001VK000001p0Gl,2024-05-15,2024-05-17,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076wy9YAA,001VK0000081ZdR,001VK000001p0Gl,2024-05-15,2024-06-11,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076xhJYAQ,001VK0000081Tcs,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076yVJYAY,001VK0000081Pr2,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076yjpYAA,001VK0000081OnW,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000076ywjYAA,001VK0000081bH3,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK00000770P4YAI,001VK0000081KMh,001VK000001p0Gl,2024-05-15,2024-05-17,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK00000771Y4YAI,001VK0000081WXZ,001VK000001p0Gl,2024-05-15,2024-05-17,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK00000771g5YAA,001VK0000081hj3,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK00000772KPYAY,001VK0000081ibt,001VK000001p0Gl,2024-05-15,2024-05-16,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK00000774KbYAI,001VK0000081Zs1,001VK000001p0Gl,2024-05-15,2024-06-11,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK00000775GfYAI,001VK0000081iVS,001VK000001p0Gl,2024-05-15,2024-05-17,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK00000775i5YAA,001VK0000081nJp,001VK000001p0Gl,2024-05-15,2024-05-17,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000007772LYAQ,001VK0000081pOr,001VK000001p0Gl,2024-05-15,2024-05-29,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK00000777YbYAI,001VK0000081qET,001VK000001p0Gl,2024-05-15,2024-05-17,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK00000778KzYAI,001VK0000081qpZ,001VK000001p0Gl,2024-05-15,2024-05-17,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK00000779fFYAQ,001VK0000081kFX,001VK000001p0Gl,2024-05-15,2024-05-17,2024-05-14,New Business,Closed Won,0.0,Arizona,Multi-Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+0066S000016opeMQAQ,0016S00003MKX7r,0011W00002QRZTe,2023-03-07,2024-05-20,2023-03-07,Existing Business,Closed Won,0.0,Nevada,Single Unit,Sales-Direct,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+0066S000016pbmVQAQ,0016S00003MLOrL,0011W00002QRZTe,2023-03-16,2023-11-01,2023-03-15,Existing Business,Closed Won,0.0,Nevada,N/A,Sales-Direct,Pro,1,Closed Won — No Revenue,0,0,1,0,0,0.0
+0066S000017VLUsQAO,0016S00003OSqhz,0011W00002QRZTe,2023-04-28,2023-12-21,2023-04-27,Existing Business,Closed Won,0.0,Nevada,Single Unit,Sales-Direct,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+0066S000018nkd8QAA,0016S00003RhOwe,0011W00002QRZTe,2023-06-27,2023-11-01,2023-06-26,Existing Business,Closed Won,0.0,Nevada,Single Unit,Sales-Direct,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+0066S000019yNzyQAE,0016S00003Vfbv9,0011W00002QRZTe,2023-09-07,2023-11-01,2023-09-07,Existing Business,Closed Won,0.0,Nevada,Multi-Unit,Sales-Direct,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+0066S000019yOKqQAM,0016S00003VfaVf,0011W00002QRZTe,2023-09-07,2023-11-01,2023-09-07,Existing Business,Closed Won,0.0,Nevada,Multi-Unit,Sales-Direct,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK0000019dJLYAY,001VK000001Arlg,0011W00002QRZTe,2023-12-02,2023-12-15,2023-12-02,Existing Business,Closed Won,0.0,Nevada,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000002UYccYAG,001VK000002aVfF,0011W00002QRZTe,2024-01-12,2024-01-18,2024-01-12,Existing Business,Closed Won,0.0,Nevada,Single Unit,Sales-BDR,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000003QaHRYA0,001VK000003ZmuU,0011W00002QRZTe,2024-02-06,2024-02-28,2024-02-06,Existing Business,Closed Won,0.0,Nevada,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000003mxfBYAQ,001VK000003wpTR,0011W00002QRZTe,2024-02-15,2024-04-03,2024-02-15,Existing Business,Closed Won,0.0,Nevada,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000006CArNYAW,001VK000006sGCP,0011W00002QRZTe,2024-04-18,2024-04-25,2024-04-18,Existing Business,Closed Won,0.0,Nevada,Single Unit,Sales-Direct,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000006CNn0YAG,001VK000006sc3F,0011W00002QRZTe,2024-04-18,2024-04-25,2024-04-18,Existing Business,Closed Won,0.0,Nevada,Single Unit,Sales-Direct,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000006CT7dYAG,001VK000006saeA,0011W00002QRZTe,2024-04-18,2024-04-25,2024-04-18,Existing Business,Closed Won,0.0,Nevada,Single Unit,Sales-Direct,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000006CTNlYAO,001VK000006scG9,0011W00002QRZTe,2024-04-18,2024-04-25,2024-04-18,Existing Business,Closed Won,0.0,Nevada,Single Unit,Sales-Direct,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000003mGqLYAU,001VK000003w0SX,0011W00001xzU6D,2024-02-15,2024-04-29,2024-02-15,Existing Business,Closed Won,0.0,California,Single Unit,Sales-Internal,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000005BNhZYAW,001VK000005gitB,001VK000003npUT,2024-03-22,2024-04-29,2024-03-21,Existing Business,Closed Won,0.0,Florida,Multi-Unit,Paid Search,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000005BO2XYAW,001VK000005gdOi,001VK000003npUT,2024-03-22,2024-04-29,2024-03-21,Existing Business,Closed Won,0.0,Florida,Multi-Unit,Paid Search,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000000o99mYAA,0016S00003XOy15,0016S00003V8g9n,2023-11-20,2024-01-26,2023-11-02,Existing Business,Closed Won,0.0,New York,N/A,Unknown,Pro,1,Closed Won — No Revenue,0,0,1,1,0,0.0
+006VK000001nBxsYAE,0016S00003WM08v,0016S00003V8fc4,2023-12-21,2024-01-26,2023-12-21,Existing Business,Closed Won,0.0,California,N/A,Unknown,Pro,1,Closed Won — No Revenue,0,0,1,1,0,0.0
+006VK000007GQFTYA4,001VK0000089e86,001VK000007up3p,2024-05-20,2024-06-10,2024-05-13,New Business,Closed Won,0.0,Georgia,Multi-Unit,Paid Social,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000007GSIsYAO,001VK0000089ew6,001VK000007up3p,2024-05-20,2024-06-10,2024-05-13,New Business,Closed Won,0.0,Georgia,Multi-Unit,Paid Social,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000007GYzOYAW,001VK0000089d5b,001VK000007up3p,2024-05-20,2024-06-10,2024-05-13,New Business,Closed Won,0.0,Georgia,Multi-Unit,Paid Social,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000007GZygYAG,001VK0000089cKo,001VK000007up3p,2024-05-20,2024-06-10,2024-05-13,New Business,Closed Won,0.0,Georgia,Multi-Unit,Paid Social,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000007GbqnYAC,001VK0000089Wc0,001VK000007up3p,2024-05-20,2024-06-10,2024-05-13,New Business,Closed Won,0.0,Georgia,Multi-Unit,Paid Search,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
+006VK000007H3qHYAS,001VK0000089fnJ,001VK000007up3p,2024-05-20,2024-06-10,2024-05-13,New Business,Closed Won,0.0,Georgia,Multi-Unit,Paid Search,Pro,1,Closed Won — No Revenue,0,0,0,0,0,0.0
